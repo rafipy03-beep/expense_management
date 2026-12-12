@@ -2,7 +2,8 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
 
-DATABASE_URL = "mysql+pymysql://root:root@localhost:3306/expense"
+# DATABASE_URL = "mysql+pymysql://root:root@localhost:3306/expense"
+DATABASE_URL = "postgresql+psycopg2://expense_uocy_user:p6nS4Ofej8oBtrEaQgLoU2RYqmAp4622@dpg-dcegsemk1f9s73a9ai00-a.oregon-postgres.render.com/expense_uocy"
 # DATABASE_URL = "postgresql+psycopg2://training_h7of_user:1tkgs5XIdDUWlxRqcUICqsZw5fGXQ7Lr@dpg-dc58nj7f3r2c73dv2u1g-a.oregon-postgres.render.com/training_h7of"
 engine = create_engine(DATABASE_URL)
 session_local = sessionmaker(autocommit=False, autoflush=False, bind=engine)
